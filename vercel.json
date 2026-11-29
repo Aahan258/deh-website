@@ -39,12 +39,12 @@
       "permanent": true
     },
     {
-      "source": "/glaucoma.aspx",
+      "source": "/Glaucoma.aspx",
       "destination": "/glaucoma",
       "permanent": true
     },
     {
-      "source": "/Glaucoma.aspx",
+      "source": "/glaucoma.aspx",
       "destination": "/glaucoma",
       "permanent": true
     },
@@ -59,12 +59,12 @@
       "permanent": true
     },
     {
-      "source": "/diagnostic-tools.aspx",
+      "source": "/Diagnostic-Tools.aspx",
       "destination": "/about#equipment",
       "permanent": true
     },
     {
-      "source": "/Diagnostic-Tools.aspx",
+      "source": "/diagnostic-tools.aspx",
       "destination": "/about#equipment",
       "permanent": true
     },
@@ -89,12 +89,12 @@
       "permanent": true
     },
     {
-      "source": "/How-to-Wach-TV.aspx",
+      "source": "/how-to-wach-tv.aspx",
       "destination": "/learn#tv",
       "permanent": true
     },
     {
-      "source": "/how-to-wach-tv.aspx",
+      "source": "/How-to-Wach-TV.aspx",
       "destination": "/learn#tv",
       "permanent": true
     },
@@ -109,12 +109,12 @@
       "permanent": true
     },
     {
-      "source": "/Photos.aspx",
+      "source": "/photos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
     {
-      "source": "/photos.aspx",
+      "source": "/Photos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
@@ -129,12 +129,12 @@
       "permanent": true
     },
     {
-      "source": "/Squint.aspx",
+      "source": "/squint.aspx",
       "destination": "/squint",
       "permanent": true
     },
     {
-      "source": "/squint.aspx",
+      "source": "/Squint.aspx",
       "destination": "/squint",
       "permanent": true
     },
@@ -159,12 +159,12 @@
       "permanent": true
     },
     {
-      "source": "/YAG-Laser-Surgery.aspx",
+      "source": "/yag-laser-surgery.aspx",
       "destination": "/cataract#yag",
       "permanent": true
     },
     {
-      "source": "/yag-laser-surgery.aspx",
+      "source": "/YAG-Laser-Surgery.aspx",
       "destination": "/cataract#yag",
       "permanent": true
     },
