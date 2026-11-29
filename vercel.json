@@ -9,18 +9,13 @@
       "permanent": true
     },
     {
-      "source": "/AboutUs.aspx",
-      "destination": "/about",
-      "permanent": true
-    },
-    {
       "source": "/aboutus.aspx",
       "destination": "/about",
       "permanent": true
     },
     {
-      "source": "/contactus.aspx",
-      "destination": "/contact",
+      "source": "/AboutUs.aspx",
+      "destination": "/about",
       "permanent": true
     },
     {
@@ -29,12 +24,17 @@
       "permanent": true
     },
     {
-      "source": "/cataract.aspx",
-      "destination": "/cataract",
+      "source": "/contactus.aspx",
+      "destination": "/contact",
       "permanent": true
     },
     {
       "source": "/Cataract.aspx",
+      "destination": "/cataract",
+      "permanent": true
+    },
+    {
+      "source": "/cataract.aspx",
       "destination": "/cataract",
       "permanent": true
     },
@@ -69,17 +69,12 @@
       "permanent": true
     },
     {
-      "source": "/eyeanatomy.aspx",
-      "destination": "/learn#how-the-eye-works",
-      "permanent": true
-    },
-    {
       "source": "/EyeAnatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
     {
-      "source": "/how-the-human-eye-works.aspx",
+      "source": "/eyeanatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
@@ -89,8 +84,8 @@
       "permanent": true
     },
     {
-      "source": "/how-to-wach-tv.aspx",
-      "destination": "/learn#tv",
+      "source": "/how-the-human-eye-works.aspx",
+      "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
     {
@@ -99,12 +94,17 @@
       "permanent": true
     },
     {
-      "source": "/how-to-work-on-the-computer.aspx",
-      "destination": "/learn#screens",
+      "source": "/how-to-wach-tv.aspx",
+      "destination": "/learn#tv",
       "permanent": true
     },
     {
       "source": "/How-to-Work-on-The-Computer.aspx",
+      "destination": "/learn#screens",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-work-on-the-computer.aspx",
       "destination": "/learn#screens",
       "permanent": true
     },
@@ -139,22 +139,22 @@
       "permanent": true
     },
     {
-      "source": "/SureOptic.aspx",
-      "destination": "/sureoptic",
-      "permanent": true
-    },
-    {
       "source": "/sureoptic.aspx",
       "destination": "/sureoptic",
       "permanent": true
     },
     {
-      "source": "/Videos.aspx",
-      "destination": "/about#inside",
+      "source": "/SureOptic.aspx",
+      "destination": "/sureoptic",
       "permanent": true
     },
     {
       "source": "/videos.aspx",
+      "destination": "/about#inside",
+      "permanent": true
+    },
+    {
+      "source": "/Videos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
@@ -169,12 +169,12 @@
       "permanent": true
     },
     {
-      "source": "/20-20-Vision.aspx",
+      "source": "/20-20-vision.aspx",
       "destination": "/learn#vision-6-6",
       "permanent": true
     },
     {
-      "source": "/20-20-vision.aspx",
+      "source": "/20-20-Vision.aspx",
       "destination": "/learn#vision-6-6",
       "permanent": true
     },

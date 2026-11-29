@@ -1,6 +1,6 @@
 {
   "_note": "Edit facts here, then run: python3 src/build.py. Keep name, address and phone exactly as on the Google Business Profile.",
-  "domain": "http://www.divyesheyehospital.com",
+  "domain": "https://www.divyesheyehospital.com",
   "name": {
     "en": "Divyesh Eye Hospital",
     "gu": "દિવ્યેશ આઈ હોસ્પિટલ"
