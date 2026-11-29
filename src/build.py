@@ -385,6 +385,19 @@ def page_home():
     step_html = "".join(f'<div class="step rv rv-d{i}"><span class="tag">0{i + 1}</span><h3>{e(t)}</h3><p>{e(p)}</p></div>' for i, (t, p) in enumerate(steps))
     so = C["sure_optic"]
     revs = review_cards(3)
+    has_vm = os.path.exists(os.path.join(OUT, "assets", "img", "visumax.webp"))
+    vm_visual = (f'<div class="doc-img rv">{img("visumax", ("ZEISS VisuMax 800 laser used for SMILE pro", "SMILE pro માટે વપરાતું ZEISS VisuMax 800 લેસર"))}</div>' if has_vm else
+                 '<div class="vm-panel rv" aria-hidden="true"><span>ZEISS</span><b>VisuMax<br>800</b><i>SMILE pro</i></div>')
+    smile_sec = f"""
+<section class="sec sec-dark"><div class="wrap doc">
+ {vm_visual}
+ <div>
+  <span class="tag rv">smile pro</span>
+  <h2 class="rv">{e(('Glasses-free vision with SMILE pro on the ZEISS VisuMax 800.', 'ZEISS VisuMax 800 પર SMILE proથી ચશ્માંથી છુટકારો.'))}</h2>
+  <p class="rv rv-d1" style="font-size:1.12rem;color:#e7e3f0">{e(('SMILE pro is the newest keyhole laser method for minus numbers and astigmatism. The laser step takes seconds per eye, with no flap. Dr Divyesh Shah performs it at Spectrum Eye Max on the VisuMax 800; your suitability check and follow-up happen here at Divyesh Eye Hospital.', 'SMILE pro માઇનસ અને સિલિન્ડર નંબર માટેની સૌથી નવી કીહોલ લેસર પદ્ધતિ છે. લેસરનો ભાગ દરેક આંખ માટે થોડી સેકન્ડ ચાલે છે, પડ કાપ્યા વગર. ડૉ. દિવ્યેશ શાહ સ્પેક્ટ્રમ આઈ મેક્સમાં VisuMax 800 પર તે કરે છે; યોગ્યતાની તપાસ અને ફોલો-અપ અહીં દિવ્યેશ આઈ હોસ્પિટલમાં થાય છે.'))}</p>
+  <div class="btns rv rv-d2"><a class="btn btn-line" style="color:#fff;border-color:#fff" href="{url('lasik')}#smilepro">{e(('Am I suitable?', 'શું હું યોગ્ય છું?'))} →</a></div>
+ </div>
+</div></section>"""
     review_sec = f"""
 <section class="sec"><div class="wrap">
  <div class="sec-head"><div><span class="tag rv">{e(('patients on google', 'ગૂગલ પર દર્દીઓ'))}</span><h2 class="rv">{e(('Read what patients write, in their own words.', 'દર્દીઓ પોતાના શબ્દોમાં શું લખે છે તે વાંચો.'))}</h2></div>
@@ -414,7 +427,8 @@ def page_home():
  <div class="rows">{rows}</div>
  <p class="rv" style="margin-top:24px"><a class="btn btn-line" href="{url('services')}">{e(('Cornea, eyelid, tear duct and more', 'કોર્નિયા, પોપચાં, આંસુની નળી અને વધુ'))} →</a></p>
 </div></section>
-<section class="sec sec-dark"><div class="wrap doc">
+{smile_sec}
+<section class="sec sec-dark" style="padding-top:0"><div class="wrap doc">
  <div class="doc-img rv">{img('drdivyesh', ('Dr Divyesh Shah', 'ડૉ. દિવ્યેશ શાહ'))}</div>
  <div>
   <span class="tag rv">{e(('the surgeon', 'સર્જન'))}</span>
@@ -430,13 +444,16 @@ def page_home():
 </div></section>
 <section class="sec"><div class="wrap">
  <div class="sec-head"><div><span class="tag rv">{e(('inside the hospital', 'હોસ્પિટલની અંદર'))}</span><h2 class="rv">{e(('What you will see when you walk in.', 'અંદર આવતાં તમે આ જોશો.'))}</h2></div>
- <p class="rv rv-d1">{e(('Photographs of our own rooms and theatre, taken in 2026. No stock images.', 'અમારા પોતાના રૂમ અને થિયેટરના 2026માં લીધેલા ફોટા. કોઈ સ્ટોક ફોટા નહીં.'))}</p></div>
+ <p class="rv rv-d1">{e(('Photographs of our own rooms, theatre and patients. No stock images.', 'અમારા પોતાના રૂમ, થિયેટર અને દર્દીઓના ફોટા. કોઈ સ્ટોક ફોટા નહીં.'))}</p></div>
  <div class="gal">
   <figure class="g-l rv">{img('lounge', ('Waiting lounge', 'વેઇટિંગ લાઉન્જ'))}<figcaption>{e(('Waiting lounge', 'વેઇટિંગ લાઉન્જ'))}</figcaption></figure>
   <figure class="g-p rv rv-d1">{img('otportrait', ('Operating table and microscope', 'ઓપરેશન ટેબલ અને માઇક્રોસ્કોપ'))}<figcaption>{e(('Operation theatre', 'ઓપરેશન થિયેટર'))}</figcaption></figure>
   <figure class="g-p rv">{img('clinicportrait', ('Examination room', 'તપાસ રૂમ'))}<figcaption>{e(('Examination room', 'તપાસ રૂમ'))}</figcaption></figure>
   <figure class="g-l rv rv-d1">{img('reception', ('Reception desk', 'રિસેપ્શન'))}<figcaption>{e(('Reception', 'રિસેપ્શન'))}</figcaption></figure>
+  <figure class="g-h rv">{img('selfie1', ('Dr Divyesh Shah with a young patient in the clinic', 'ક્લિનિકમાં નાના દર્દી સાથે ડૉ. દિવ્યેશ શાહ'))}<figcaption>{e(('With a young patient', 'નાના દર્દી સાથે'))}</figcaption></figure>
+  <figure class="g-h rv rv-d1">{img('selfie2', ('Dr Divyesh Shah with a young patient after a check-up', 'તપાસ પછી નાના દર્દી સાથે ડૉ. દિવ્યેશ શાહ'))}<figcaption>{e(('After a check-up', 'તપાસ પછી'))}</figcaption></figure>
  </div>
+ <p class="cap rv">{e(('Patient photos are shared with the families’ consent.', 'દર્દીઓના ફોટા પરિવારોની સંમતિથી મૂકેલા છે.'))}</p>
 </div></section>
 <section class="sec sec-sage"><div class="wrap">
  <div class="sec-head"><div><span class="tag rv">{e(('your visit', 'તમારી મુલાકાત'))}</span><h2 class="rv">{e(('How a visit works.', 'મુલાકાત કેવી રીતે થાય છે.'))}</h2></div></div>
@@ -463,11 +480,13 @@ def page_service(slug):
     if d.get("beforeafter"):
         figs = "".join(f'<figure class="rv rv-d{i % 3}">{img(n, (f"Patient {i + 1}, before and after", f"દર્દી {i + 1}, પહેલાં અને પછી"), sizes="(max-width:820px) 100vw, 33vw")}<figcaption>{e(("Before (left) and after (right).", "પહેલાં (ડાબે) અને પછી (જમણે)."))}</figcaption></figure>' for i, n in enumerate(d["beforeafter"]))
         ba = f"""<section class="sec" style="padding-top:0"><div class="wrap">
- <div class="sec-head"><div><span class="tag rv">{e(('results', 'પરિણામ'))}</span><h2 class="rv">{e(('Before and after squint treatment.', 'ત્રાંસી આંખની સારવાર પહેલાં અને પછી.'))}</h2></div>
+ <div class="sec-head"><div><span class="tag rv">{e(('results', 'પરિણામ'))}</span><h2 class="rv">{e(d.get('ba_title', ('Before and after.', 'પહેલાં અને પછી.')))}</h2></div>
  <p class="rv rv-d1">{e(('Our own patients, published with their written consent (or a parent’s, for children). Results differ from person to person.', 'અમારા પોતાના દર્દીઓ, તેમની (બાળકો માટે માતા-પિતાની) લેખિત સંમતિથી પ્રકાશિત. દરેક વ્યક્તિમાં પરિણામ જુદું હોય છે.'))}</p></div>
  <div class="ba">{figs}</div></div></section>"""
     consent = ""
-    if slug in ("prosthetic", "squint"):
+    if d.get("cap"):
+        consent = f'<p class="cap">{e(d["cap"])}</p>'
+    elif slug in ("prosthetic", "squint"):
         consent = f'<p class="cap">{e(("Published with the patients’ written consent.", "દર્દીઓની લેખિત સંમતિથી પ્રકાશિત."))}</p>'
     faqs = "".join(f'<details><summary>{e(q)}</summary><div class="ans"><p>{e(a)}</p></div></details>' for q, a in d["faqs"])
     rel = "".join(f'<a class="row rv" href="{url(r)}"><span class="num">→</span><h3>{e(SERVICES[r]["nav"])}</h3><p>{e(SERVICES[r]["short"])}</p><span class="thumb">{img(SERVICES[r]["thumb"], SERVICES[r]["img_alt"], sizes="180px")}</span></a>' for r in d["related"])
@@ -705,7 +724,7 @@ def page_404():
 def pages():
     P = [
         dict(slug="", title=("Eye hospital in Adajan, Surat · Dr Divyesh Shah", "અડાજણ, સુરતમાં આંખની હોસ્પિટલ · ડૉ. દિવ્યેશ શાહ"), bare_title=False,
-             desc=("Divyesh Eye Hospital, New Adajan, Surat. Cataract, glaucoma, retina, squint, LASIK, SMILE, ICL and artificial eye care by Dr Divyesh Shah, MS (Ophthalmology), since 2006. Call or WhatsApp +91 78743 84848.",
+             desc=("Divyesh Eye Hospital, New Adajan, Surat. Cataract, glaucoma, retina, squint, SMILE pro, LASIK, ICL and artificial eye care by Dr Divyesh Shah, MS (Ophthalmology), since 2006. Call or WhatsApp +91 78743 84848.",
                    "દિવ્યેશ આઈ હોસ્પિટલ, ન્યુ અડાજણ, સુરત. ડૉ. દિવ્યેશ શાહ, MS (આંખ) દ્વારા 2006થી મોતિયો, ઝામર, પડદો, ત્રાંસી આંખ, LASIK અને કૃત્રિમ આંખની સારવાર. ફોન કે વોટ્સએપ +91 78743 84848."),
              body=page_home, schema=[clinic_schema(), doctor_schema()]),
         dict(slug="about", title=("Dr Divyesh Shah, eye surgeon", "ડૉ. દિવ્યેશ શાહ, આંખના સર્જન"),
@@ -713,8 +732,8 @@ def pages():
                    "ડૉ. દિવ્યેશ શાહ, MBBS, MS (આંખ), બી.જે. મેડિકલ કોલેજ. 2006થી દિવ્યેશ આઈ હોસ્પિટલ, ન્યુ અડાજણ, સુરતમાં, 1 લાખથી વધુ ઓપરેશન."),
              body=page_about, schema=[doctor_schema(), clinic_schema()], og="drdivyesh"),
         dict(slug="services", title=("Eye treatments", "આંખની સારવાર"),
-             desc=("All eye treatments at Divyesh Eye Hospital, Surat: cataract, glaucoma, retina, LASIK, SMILE and ICL, squint, cornea and keratoconus, eyelid and tear duct surgery, artificial eye.",
-                   "દિવ્યેશ આઈ હોસ્પિટલ, સુરતમાં આંખની બધી સારવાર: મોતિયો, ઝામર, પડદો, LASIK, SMILE અને ICL, ત્રાંસી આંખ, કોર્નિયા, પોપચાં અને આંસુની નળી, કૃત્રિમ આંખ."),
+             desc=("All eye treatments at Divyesh Eye Hospital, Surat: cataract, glaucoma, retina, SMILE pro, LASIK and ICL, squint, cornea and keratoconus, eyelid and tear duct surgery, artificial eye.",
+                   "દિવ્યેશ આઈ હોસ્પિટલ, સુરતમાં આંખની બધી સારવાર: મોતિયો, ઝામર, પડદો, SMILE pro, LASIK અને ICL, ત્રાંસી આંખ, કોર્નિયા, પોપચાં અને આંસુની નળી, કૃત્રિમ આંખ."),
              body=page_services, schema=[]),
     ]
     for s in ORDER:

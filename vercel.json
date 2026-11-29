@@ -9,18 +9,13 @@
       "permanent": true
     },
     {
-      "source": "/aboutus.aspx",
-      "destination": "/about",
-      "permanent": true
-    },
-    {
       "source": "/AboutUs.aspx",
       "destination": "/about",
       "permanent": true
     },
     {
-      "source": "/contactus.aspx",
-      "destination": "/contact",
+      "source": "/aboutus.aspx",
+      "destination": "/about",
       "permanent": true
     },
     {
@@ -29,12 +24,17 @@
       "permanent": true
     },
     {
-      "source": "/Cataract.aspx",
-      "destination": "/cataract",
+      "source": "/contactus.aspx",
+      "destination": "/contact",
       "permanent": true
     },
     {
       "source": "/cataract.aspx",
+      "destination": "/cataract",
+      "permanent": true
+    },
+    {
+      "source": "/Cataract.aspx",
       "destination": "/cataract",
       "permanent": true
     },
@@ -59,18 +59,13 @@
       "permanent": true
     },
     {
-      "source": "/Diagnostic-Tools.aspx",
-      "destination": "/about#equipment",
-      "permanent": true
-    },
-    {
       "source": "/diagnostic-tools.aspx",
       "destination": "/about#equipment",
       "permanent": true
     },
     {
-      "source": "/eyeanatomy.aspx",
-      "destination": "/learn#how-the-eye-works",
+      "source": "/Diagnostic-Tools.aspx",
+      "destination": "/about#equipment",
       "permanent": true
     },
     {
@@ -79,12 +74,17 @@
       "permanent": true
     },
     {
-      "source": "/How-the-Human-Eye-Works.aspx",
+      "source": "/eyeanatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
     {
       "source": "/how-the-human-eye-works.aspx",
+      "destination": "/learn#how-the-eye-works",
+      "permanent": true
+    },
+    {
+      "source": "/How-the-Human-Eye-Works.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
@@ -99,12 +99,12 @@
       "permanent": true
     },
     {
-      "source": "/How-to-Work-on-The-Computer.aspx",
+      "source": "/how-to-work-on-the-computer.aspx",
       "destination": "/learn#screens",
       "permanent": true
     },
     {
-      "source": "/how-to-work-on-the-computer.aspx",
+      "source": "/How-to-Work-on-The-Computer.aspx",
       "destination": "/learn#screens",
       "permanent": true
     },
@@ -149,18 +149,13 @@
       "permanent": true
     },
     {
-      "source": "/Videos.aspx",
-      "destination": "/about#inside",
-      "permanent": true
-    },
-    {
       "source": "/videos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
     {
-      "source": "/YAG-Laser-Surgery.aspx",
-      "destination": "/cataract#yag",
+      "source": "/Videos.aspx",
+      "destination": "/about#inside",
       "permanent": true
     },
     {
@@ -169,12 +164,17 @@
       "permanent": true
     },
     {
-      "source": "/20-20-vision.aspx",
-      "destination": "/learn#vision-6-6",
+      "source": "/YAG-Laser-Surgery.aspx",
+      "destination": "/cataract#yag",
       "permanent": true
     },
     {
       "source": "/20-20-Vision.aspx",
+      "destination": "/learn#vision-6-6",
+      "permanent": true
+    },
+    {
+      "source": "/20-20-vision.aspx",
       "destination": "/learn#vision-6-6",
       "permanent": true
     },
