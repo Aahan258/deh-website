@@ -819,6 +819,26 @@ def build():
         ],
     }
     write(os.path.join(OUT, "..", "vercel.json"), json.dumps(vercel, indent=2) + "\n")
+    # IIS (Plesk on Windows): same redirects, clean URLs, webp type, custom 404
+    from xml.sax.saxutils import quoteattr
+    rules = []
+    for i, (k, v) in enumerate(old.items()):
+        rules.append(f'<rule name="old{i}" stopProcessing="true"><match url="^{k.replace(".", "\\.")}$" ignoreCase="true"/><action type="Redirect" url={quoteattr(v)} redirectType="Permanent"/></rule>')
+    rules.append('<rule name="default-aspx" stopProcessing="true"><match url="^default\\.aspx$" ignoreCase="true"/><action type="Redirect" url="/" redirectType="Permanent"/></rule>')
+    rules.append(f'<rule name="review" stopProcessing="true"><match url="^review/?$" ignoreCase="true"/><action type="Redirect" url={quoteattr(review_target)} redirectType="Found"/></rule>')
+    rules.append('<rule name="book" stopProcessing="true"><match url="^book/?$" ignoreCase="true"/><action type="Redirect" url="/contact#book" redirectType="Found"/></rule>')
+    rules.append('<rule name="strip-html" stopProcessing="true"><match url="^(.+)\\.html$"/><conditions><add input="{REQUEST_METHOD}" pattern="GET"/><add input="{URL}" pattern="^/404\\.html$" negate="true"/></conditions><action type="Redirect" url="/{R:1}" redirectType="Permanent"/></rule>')
+    rules.append('<rule name="clean-urls" stopProcessing="true"><match url="^(.+?)/?$"/><conditions><add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true"/><add input="{REQUEST_FILENAME}" matchType="IsDirectory" negate="true"/><add input="{REQUEST_FILENAME}.html" matchType="IsFile"/></conditions><action type="Rewrite" url="{R:1}.html"/></rule>')
+    webconfig = ('<?xml version="1.0" encoding="UTF-8"?>\n<configuration><system.webServer>'
+        '<defaultDocument enabled="true"><files><clear/><add value="index.html"/></files></defaultDocument>'
+        '<staticContent><remove fileExtension=".webp"/><mimeMap fileExtension=".webp" mimeType="image/webp"/>'
+        '<clientCache cacheControlMode="UseMaxAge" cacheControlMaxAge="7.00:00:00"/></staticContent>'
+        '<httpErrors errorMode="Custom" existingResponse="Replace"><remove statusCode="404" subStatusCode="-1"/>'
+        '<error statusCode="404" path="/404.html" responseMode="ExecuteURL"/></httpErrors>'
+        '<httpProtocol><customHeaders><remove name="X-Powered-By"/><add name="X-Content-Type-Options" value="nosniff"/></customHeaders></httpProtocol>'
+        '<rewrite><rules>' + "".join(rules) + '</rules></rewrite>'
+        '</system.webServer></configuration>\n')
+    write(os.path.join(OUT, "web.config"), webconfig)
     print(f"Built {count} pages into {OUT}")
 
 

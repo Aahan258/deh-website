@@ -19,12 +19,12 @@
       "permanent": true
     },
     {
-      "source": "/ContactUs.aspx",
+      "source": "/contactus.aspx",
       "destination": "/contact",
       "permanent": true
     },
     {
-      "source": "/contactus.aspx",
+      "source": "/ContactUs.aspx",
       "destination": "/contact",
       "permanent": true
     },
@@ -69,12 +69,12 @@
       "permanent": true
     },
     {
-      "source": "/EyeAnatomy.aspx",
+      "source": "/eyeanatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
     {
-      "source": "/eyeanatomy.aspx",
+      "source": "/EyeAnatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
@@ -89,12 +89,12 @@
       "permanent": true
     },
     {
-      "source": "/how-to-wach-tv.aspx",
+      "source": "/How-to-Wach-TV.aspx",
       "destination": "/learn#tv",
       "permanent": true
     },
     {
-      "source": "/How-to-Wach-TV.aspx",
+      "source": "/how-to-wach-tv.aspx",
       "destination": "/learn#tv",
       "permanent": true
     },
@@ -109,18 +109,13 @@
       "permanent": true
     },
     {
-      "source": "/photos.aspx",
-      "destination": "/about#inside",
-      "permanent": true
-    },
-    {
       "source": "/Photos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
     {
-      "source": "/Services.aspx",
-      "destination": "/services",
+      "source": "/photos.aspx",
+      "destination": "/about#inside",
       "permanent": true
     },
     {
@@ -129,8 +124,8 @@
       "permanent": true
     },
     {
-      "source": "/squint.aspx",
-      "destination": "/squint",
+      "source": "/Services.aspx",
+      "destination": "/services",
       "permanent": true
     },
     {
@@ -139,8 +134,8 @@
       "permanent": true
     },
     {
-      "source": "/sureoptic.aspx",
-      "destination": "/sureoptic",
+      "source": "/squint.aspx",
+      "destination": "/squint",
       "permanent": true
     },
     {
@@ -149,8 +144,8 @@
       "permanent": true
     },
     {
-      "source": "/videos.aspx",
-      "destination": "/about#inside",
+      "source": "/sureoptic.aspx",
+      "destination": "/sureoptic",
       "permanent": true
     },
     {
@@ -159,12 +154,17 @@
       "permanent": true
     },
     {
-      "source": "/yag-laser-surgery.aspx",
-      "destination": "/cataract#yag",
+      "source": "/videos.aspx",
+      "destination": "/about#inside",
       "permanent": true
     },
     {
       "source": "/YAG-Laser-Surgery.aspx",
+      "destination": "/cataract#yag",
+      "permanent": true
+    },
+    {
+      "source": "/yag-laser-surgery.aspx",
       "destination": "/cataract#yag",
       "permanent": true
     },
