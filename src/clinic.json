@@ -1,0 +1,85 @@
+{
+  "_note": "Edit facts here, then run: python3 src/build.py. Keep name, address and phone exactly as on the Google Business Profile.",
+  "domain": "https://www.divyesheyehospital.com",
+  "name": {
+    "en": "Divyesh Eye Hospital",
+    "gu": "દિવ્યેશ આઈ હોસ્પિટલ"
+  },
+  "doctor": {
+    "en": "Dr Divyesh Shah",
+    "gu": "ડૉ. દિવ્યેશ શાહ"
+  },
+  "qualifications": "MBBS, MS (Ophthalmology), B.J. Medical College",
+  "practising_since": 2006,
+  "surgeries": {
+    "en": "1 lakh+",
+    "gu": "1 લાખ+"
+  },
+  "phone_main": "+917874384848",
+  "phone_main_display": "+91 78743 84848",
+  "whatsapp": "917874384848",
+  "email": "divyesheyehospital98@gmail.com",
+  "address": {
+    "street": "102, Modheshwari Complex, Opp. L.P. Savani School, Adajan Gam, Adajan",
+    "city": "Surat",
+    "region": "Gujarat",
+    "postal": "395009",
+    "country": "IN",
+    "gu": "102, મોઢેશ્વરી કોમ્પ્લેક્સ, એલ.પી. સવાણી સ્કૂલની સામે, અડાજણ ગામ, અડાજણ, સુરત, ગુજરાત 395009",
+    "lat": 21.2003904,
+    "lng": 72.7826542
+  },
+  "hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "slots": [
+      [
+        "10:00",
+        "20:00"
+      ]
+    ],
+    "en": "Monday to Saturday, 10 am to 8 pm. OPD 10 am to 1 pm and 5 pm to 8 pm; 1 pm to 5 pm is surgery time. Sunday closed.",
+    "gu": "સોમવારથી શનિવાર, સવારે 10 થી રાત્રે 8. OPD સવારે 10 થી બપોરે 1 અને સાંજે 5 થી રાત્રે 8; બપોરે 1 થી 5 ઓપરેશનનો સમય. રવિવારે બંધ.",
+    "short_en": "Mon to Sat · OPD 10–1 and 5–8",
+    "short_gu": "સોમથી શનિ · OPD 10–1 અને 5–8"
+  },
+  "google_maps_url": "https://maps.google.com/?cid=8157405033559428757",
+  "google_maps_embed": "https://maps.google.com/maps?q=Divyesh%20Eye%20Hospital%2C%20Modheshwari%20Complex%2C%20Adajan%2C%20Surat&z=16&output=embed",
+  "google_review_url": "https://g.page/r/CZUOS4Ko7DRxEBE/review",
+  "google_rating": 4.9,
+  "google_review_count": 110,
+  "google_rating_checked_on": "29 Nov 2026",
+  "form_endpoint": "",
+  "sure_optic": {
+    "name": "Sure Optic",
+    "street": "104, Modheshwari Complex, Opp. L.P. Savani School, Honey Park Road, New Adajan",
+    "gu": "104, મોઢેશ્વરી કોમ્પ્લેક્સ, એલ.પી. સવાણી સ્કૂલની સામે, હની પાર્ક રોડ, ન્યુ અડાજણ, સુરત 395009",
+    "phone": "+919408626090",
+    "phone_display": "+91 94086 26090",
+    "email": "sureoptic@gmail.com",
+    "brands": [
+      "Ray-Ban",
+      "Vogue",
+      "Fossil",
+      "Pierre Cardin",
+      "Polaroid",
+      "Safilo",
+      "7th Street",
+      "Essilor",
+      "Crizal",
+      "Varilux",
+      "Shamir",
+      "Transitions",
+      "Vision Rx"
+    ]
+  },
+  "same_as": [
+    "https://www.instagram.com/divyesh_eye_hospital/"
+  ]
+}

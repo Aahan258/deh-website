@@ -1,0 +1,226 @@
+{
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.aspx",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/aboutus.aspx",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/AboutUs.aspx",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contactus.aspx",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/ContactUs.aspx",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/Cataract.aspx",
+      "destination": "/cataract",
+      "permanent": true
+    },
+    {
+      "source": "/cataract.aspx",
+      "destination": "/cataract",
+      "permanent": true
+    },
+    {
+      "source": "/glaucoma.aspx",
+      "destination": "/glaucoma",
+      "permanent": true
+    },
+    {
+      "source": "/Glaucoma.aspx",
+      "destination": "/glaucoma",
+      "permanent": true
+    },
+    {
+      "source": "/DiabeticRetinopathy.aspx",
+      "destination": "/retina",
+      "permanent": true
+    },
+    {
+      "source": "/diabeticretinopathy.aspx",
+      "destination": "/retina",
+      "permanent": true
+    },
+    {
+      "source": "/Diagnostic-Tools.aspx",
+      "destination": "/about#equipment",
+      "permanent": true
+    },
+    {
+      "source": "/diagnostic-tools.aspx",
+      "destination": "/about#equipment",
+      "permanent": true
+    },
+    {
+      "source": "/eyeanatomy.aspx",
+      "destination": "/learn#how-the-eye-works",
+      "permanent": true
+    },
+    {
+      "source": "/EyeAnatomy.aspx",
+      "destination": "/learn#how-the-eye-works",
+      "permanent": true
+    },
+    {
+      "source": "/How-the-Human-Eye-Works.aspx",
+      "destination": "/learn#how-the-eye-works",
+      "permanent": true
+    },
+    {
+      "source": "/how-the-human-eye-works.aspx",
+      "destination": "/learn#how-the-eye-works",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-wach-tv.aspx",
+      "destination": "/learn#tv",
+      "permanent": true
+    },
+    {
+      "source": "/How-to-Wach-TV.aspx",
+      "destination": "/learn#tv",
+      "permanent": true
+    },
+    {
+      "source": "/How-to-Work-on-The-Computer.aspx",
+      "destination": "/learn#screens",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-work-on-the-computer.aspx",
+      "destination": "/learn#screens",
+      "permanent": true
+    },
+    {
+      "source": "/photos.aspx",
+      "destination": "/about#inside",
+      "permanent": true
+    },
+    {
+      "source": "/Photos.aspx",
+      "destination": "/about#inside",
+      "permanent": true
+    },
+    {
+      "source": "/Services.aspx",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services.aspx",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/squint.aspx",
+      "destination": "/squint",
+      "permanent": true
+    },
+    {
+      "source": "/Squint.aspx",
+      "destination": "/squint",
+      "permanent": true
+    },
+    {
+      "source": "/sureoptic.aspx",
+      "destination": "/sureoptic",
+      "permanent": true
+    },
+    {
+      "source": "/SureOptic.aspx",
+      "destination": "/sureoptic",
+      "permanent": true
+    },
+    {
+      "source": "/Videos.aspx",
+      "destination": "/about#inside",
+      "permanent": true
+    },
+    {
+      "source": "/videos.aspx",
+      "destination": "/about#inside",
+      "permanent": true
+    },
+    {
+      "source": "/YAG-Laser-Surgery.aspx",
+      "destination": "/cataract#yag",
+      "permanent": true
+    },
+    {
+      "source": "/yag-laser-surgery.aspx",
+      "destination": "/cataract#yag",
+      "permanent": true
+    },
+    {
+      "source": "/20-20-vision.aspx",
+      "destination": "/learn#vision-6-6",
+      "permanent": true
+    },
+    {
+      "source": "/20-20-Vision.aspx",
+      "destination": "/learn#vision-6-6",
+      "permanent": true
+    },
+    {
+      "source": "/Default.aspx",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/default.aspx",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/review",
+      "destination": "https://g.page/r/CZUOS4Ko7DRxEBE/review",
+      "permanent": false
+    },
+    {
+      "source": "/book",
+      "destination": "/contact#book",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/img/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
