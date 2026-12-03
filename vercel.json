@@ -29,18 +29,13 @@
       "permanent": true
     },
     {
-      "source": "/Cataract.aspx",
-      "destination": "/cataract",
-      "permanent": true
-    },
-    {
       "source": "/cataract.aspx",
       "destination": "/cataract",
       "permanent": true
     },
     {
-      "source": "/Glaucoma.aspx",
-      "destination": "/glaucoma",
+      "source": "/Cataract.aspx",
+      "destination": "/cataract",
       "permanent": true
     },
     {
@@ -49,12 +44,17 @@
       "permanent": true
     },
     {
-      "source": "/DiabeticRetinopathy.aspx",
-      "destination": "/retina",
+      "source": "/Glaucoma.aspx",
+      "destination": "/glaucoma",
       "permanent": true
     },
     {
       "source": "/diabeticretinopathy.aspx",
+      "destination": "/retina",
+      "permanent": true
+    },
+    {
+      "source": "/DiabeticRetinopathy.aspx",
       "destination": "/retina",
       "permanent": true
     },
@@ -69,22 +69,22 @@
       "permanent": true
     },
     {
-      "source": "/EyeAnatomy.aspx",
-      "destination": "/learn#how-the-eye-works",
-      "permanent": true
-    },
-    {
       "source": "/eyeanatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
     {
-      "source": "/How-the-Human-Eye-Works.aspx",
+      "source": "/EyeAnatomy.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
     {
       "source": "/how-the-human-eye-works.aspx",
+      "destination": "/learn#how-the-eye-works",
+      "permanent": true
+    },
+    {
+      "source": "/How-the-Human-Eye-Works.aspx",
       "destination": "/learn#how-the-eye-works",
       "permanent": true
     },
@@ -109,18 +109,13 @@
       "permanent": true
     },
     {
-      "source": "/photos.aspx",
-      "destination": "/about#inside",
-      "permanent": true
-    },
-    {
       "source": "/Photos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
     {
-      "source": "/services.aspx",
-      "destination": "/services",
+      "source": "/photos.aspx",
+      "destination": "/about#inside",
       "permanent": true
     },
     {
@@ -129,12 +124,17 @@
       "permanent": true
     },
     {
-      "source": "/squint.aspx",
-      "destination": "/squint",
+      "source": "/services.aspx",
+      "destination": "/services",
       "permanent": true
     },
     {
       "source": "/Squint.aspx",
+      "destination": "/squint",
+      "permanent": true
+    },
+    {
+      "source": "/squint.aspx",
       "destination": "/squint",
       "permanent": true
     },
@@ -149,22 +149,22 @@
       "permanent": true
     },
     {
-      "source": "/videos.aspx",
-      "destination": "/about#inside",
-      "permanent": true
-    },
-    {
       "source": "/Videos.aspx",
       "destination": "/about#inside",
       "permanent": true
     },
     {
-      "source": "/yag-laser-surgery.aspx",
-      "destination": "/cataract#yag",
+      "source": "/videos.aspx",
+      "destination": "/about#inside",
       "permanent": true
     },
     {
       "source": "/YAG-Laser-Surgery.aspx",
+      "destination": "/cataract#yag",
+      "permanent": true
+    },
+    {
+      "source": "/yag-laser-surgery.aspx",
       "destination": "/cataract#yag",
       "permanent": true
     },

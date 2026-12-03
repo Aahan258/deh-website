@@ -408,12 +408,12 @@ def page_home():
     return f"""
 <section class="hero"><div class="wrap">
  <span class="tag rv">{e(('eye hospital · new adajan · surat', 'આંખની હોસ્પિટલ · ન્યુ અડાજણ · સુરત'))}</span>
- <h1 class="rv">{g(('<span>Nearly 20 years.</span> <span>More than <em>1 lakh</em> surgeries.</span> <span>One eye surgeon.</span>', '<span>લગભગ 20 વર્ષ.</span> <span><em>1 લાખ</em>થી વધુ ઓપરેશન.</span> <span>એક જ આંખના સર્જન.</span>'))}</h1>
+ <h1 class="rv">{g(('<span>Operating since 1997.</span> <span>More than <em>1 lakh</em> surgeries.</span> <span>One eye surgeon.</span>', '<span>1997થી સર્જન.</span> <span><em>1 લાખ</em>થી વધુ ઓપરેશન.</span> <span>એક જ આંખના સર્જન.</span>'))}</h1>
  <div class="hero-row">
   <div class="rv rv-d1"><p class="lead">{e(('Cataract, glaucoma, retina and diabetes, squint and children’s eyes, glasses-free vision and artificial eyes, under Dr Divyesh Shah, MS (Ophthalmology).', 'મોતિયો, ઝામર, પડદો અને ડાયાબિટીસ, ત્રાંસી આંખ અને બાળકોની આંખ, ચશ્માંથી છુટકારો અને કૃત્રિમ આંખ: ડૉ. દિવ્યેશ શાહ, MS (આંખ) હેઠળ.'))}</p>{contact_buttons()}</div>
   <div class="stats rv rv-d2">
-   <div class="stat"><b>{C['practising_since']}</b><span>{e(('the year Dr Shah started here', 'ડૉ. શાહે અહીં શરૂઆત કરી તે વર્ષ'))}</span></div>
-   <div class="stat"><b>{e(C['surgeries'])}</b><span>{e(('eye surgeries performed', 'આંખનાં ઓપરેશન'))}</span></div>
+   <div class="stat"><b>{C['operating_since']}</b><span>{e(('the year Dr Shah began operating', 'ડૉ. શાહે ઓપરેશન શરૂ કર્યાં તે વર્ષ'))}</span></div>
+   <div class="stat"><b>{e(C['surgeries'])}</b><span>{e(('eye surgeries by an NMC-registered surgeon', 'NMC-રજિસ્ટર્ડ સર્જન દ્વારા આંખનાં ઓપરેશન'))}</span></div>
    <div class="stat"><b>{e(('6 days', '6 દિવસ'))}</b><span>{e(('a week · OPD 10–1 and 5–8', 'અઠવાડિયે · OPD 10–1 અને 5–8'))}</span></div>
   </div>
  </div>
@@ -436,8 +436,8 @@ def page_home():
   <p class="rv rv-d1" style="font-size:1.15rem;color:#e7e3f0">{e(('He has run Divyesh Eye Hospital in New Adajan since 2006. The doctor who examines you is the doctor who operates on you and sees you at every follow-up.', 'તેઓ 2006થી ન્યુ અડાજણમાં દિવ્યેશ આઈ હોસ્પિટલ ચલાવે છે. જે ડૉક્ટર તમારી તપાસ કરે છે તે જ ઓપરેશન કરે છે અને દરેક ફોલો-અપમાં મળે છે.'))}</p>
   <ul class="creds rv rv-d2">
    <li><b>{e(('Qualifications', 'લાયકાત'))}</b><span>MBBS, MS (Ophthalmology), B.J. Medical College</span></li>
-   <li><b>{e(('Experience', 'અનુભવ'))}</b><span>{e(('About 20 years at this hospital', 'આ હોસ્પિટલમાં આશરે 20 વર્ષ'))}</span></li>
-   <li><b>{e(('Surgeries', 'ઓપરેશન'))}</b><span>{e(('More than 1 lakh', '1 લાખથી વધુ'))}</span></li>
+   <li><b>{e(('Experience', 'અનુભવ'))}</b><span>{e(('Operating since 1997, at this hospital since 2006', '1997થી ઓપરેશન, 2006થી આ હોસ્પિટલમાં'))}</span></li>
+   <li><b>{e(('Surgeries', 'ઓપરેશન'))}</b><span>{e(('More than 1 lakh, as an NMC-registered surgeon', '1 લાખથી વધુ, NMC-રજિસ્ટર્ડ સર્જન તરીકે'))}</span></li>
   </ul>
   <a class="btn btn-line rv" style="color:#fff;border-color:#fff" href="{url('about')}">{e(('About Dr Shah and the hospital', 'ડૉ. શાહ અને હોસ્પિટલ વિશે'))} →</a>
  </div>
@@ -557,20 +557,21 @@ def page_about():
   <p class="crumb rv"><a href="{url('')}">{e(T['home'])}</a> / {e(T['about'])}</p>
   <span class="tag rv">{e(('about', 'અમારા વિશે'))}</span>
   <h1 class="rv">{e(C['doctor'])}</h1>
-  <p class="lead rv rv-d1" style="margin-top:24px">{e(('Eye surgeon. MBBS and MS (Ophthalmology) from B.J. Medical College. Running Divyesh Eye Hospital in New Adajan, Surat, since 2006.', 'આંખના સર્જન. બી.જે. મેડિકલ કોલેજમાંથી MBBS અને MS (આંખ). 2006થી ન્યુ અડાજણ, સુરતમાં દિવ્યેશ આઈ હોસ્પિટલ ચલાવે છે.'))}</p>
+  <p class="lead rv rv-d1" style="margin-top:24px">{e(('Eye surgeon since 1997. MBBS and MS (Ophthalmology) from B.J. Medical College. Running Divyesh Eye Hospital in New Adajan, Surat, since 2006.', '1997થી આંખના સર્જન. બી.જે. મેડિકલ કોલેજમાંથી MBBS અને MS (આંખ). 2006થી ન્યુ અડાજણ, સુરતમાં દિવ્યેશ આઈ હોસ્પિટલ ચલાવે છે.'))}</p>
  </div>
  <div class="img rv rv-d1">{img('drdivyesh', ('Dr Divyesh Shah', 'ડૉ. દિવ્યેશ શાહ'), eager=True)}</div>
 </div></section>
 <section class="sec" style="padding-top:clamp(24px,4vw,48px)"><div class="wrap two">
  <div><span class="tag rv">{e(('the surgeon', 'સર્જન'))}</span><h2 class="rv">{e(('One doctor, from first check to last follow-up.', 'પહેલી તપાસથી છેલ્લા ફોલો-અપ સુધી એક જ ડૉક્ટર.'))}</h2></div>
  <div class="rv rv-d1">
-  <p>{e(('Dr Divyesh Shah has looked after eyes in Surat for about twenty years, and has performed more than one lakh eye surgeries. He is the hospital’s surgeon. The doctor who examines you is the doctor who operates and who sees you after surgery.', 'ડૉ. દિવ્યેશ શાહ આશરે વીસ વર્ષથી સુરતમાં આંખની સારવાર કરે છે, અને તેમણે 1 લાખથી વધુ આંખનાં ઓપરેશન કર્યાં છે. તેઓ હોસ્પિટલના સર્જન છે. જે ડૉક્ટર તપાસ કરે છે તે જ ઓપરેશન કરે છે અને ઓપરેશન પછી મળે છે.'))}</p>
+  <p>{e(('Dr Divyesh Shah has been operating on eyes since 1997 and has run Divyesh Eye Hospital since 2006. As an NMC-registered eye surgeon, he has performed more than one lakh eye surgeries. He is the hospital’s surgeon. The doctor who examines you is the doctor who operates and who sees you after surgery.', 'ડૉ. દિવ્યેશ શાહ 1997થી આંખનાં ઓપરેશન કરે છે અને 2006થી દિવ્યેશ આઈ હોસ્પિટલ ચલાવે છે. NMC-રજિસ્ટર્ડ આંખના સર્જન તરીકે તેમણે 1 લાખથી વધુ આંખનાં ઓપરેશન કર્યાં છે. તેઓ હોસ્પિટલના સર્જન છે. જે ડૉક્ટર તપાસ કરે છે તે જ ઓપરેશન કરે છે અને ઓપરેશન પછી મળે છે.'))}</p>
   <p>{e(('His work covers cataract surgery in adults and children, glaucoma, retina and diabetic eye disease, squint, cornea, eyelid and tear duct problems, and artificial eyes.', 'તેમનું કામ પુખ્ત અને બાળકોમાં મોતિયાનું ઓપરેશન, ઝામર, પડદો અને ડાયાબિટીસની આંખની બીમારી, ત્રાંસી આંખ, કોર્નિયા, પોપચાં અને આંસુની નળીની તકલીફો, અને કૃત્રિમ આંખ સુધી ફેલાયેલું છે.'))}</p>
   <ul class="creds">
    <li><b>{e(('Qualifications', 'લાયકાત'))}</b><span>MBBS, MS (Ophthalmology)</span></li>
    <li><b>{e(('Trained at', 'અભ્યાસ'))}</b><span>B.J. Medical College</span></li>
+   <li><b>{e(('Operating since', 'ઓપરેશન'))}</b><span>{e(('1997', '1997થી'))}</span></li>
    <li><b>{e(('At this hospital', 'આ હોસ્પિટલમાં'))}</b><span>{e(('Since 2006', '2006થી'))}</span></li>
-   <li><b>{e(('Surgeries', 'ઓપરેશન'))}</b><span>{e(('More than 1 lakh', '1 લાખથી વધુ'))}</span></li>
+   <li><b>{e(('Surgeries', 'ઓપરેશન'))}</b><span>{e(('More than 1 lakh, as an NMC-registered surgeon', '1 લાખથી વધુ, NMC-રજિસ્ટર્ડ સર્જન તરીકે'))}</span></li>
   </ul>
  </div>
 </div></section>
@@ -724,12 +725,12 @@ def page_404():
 def pages():
     P = [
         dict(slug="", title=("Eye hospital in Adajan, Surat · Dr Divyesh Shah", "અડાજણ, સુરતમાં આંખની હોસ્પિટલ · ડૉ. દિવ્યેશ શાહ"), bare_title=False,
-             desc=("Divyesh Eye Hospital, New Adajan, Surat. Cataract, glaucoma, retina, squint, SMILE pro, LASIK, ICL and artificial eye care by Dr Divyesh Shah, MS (Ophthalmology), since 2006. Call or WhatsApp +91 78743 84848.",
-                   "દિવ્યેશ આઈ હોસ્પિટલ, ન્યુ અડાજણ, સુરત. ડૉ. દિવ્યેશ શાહ, MS (આંખ) દ્વારા 2006થી મોતિયો, ઝામર, પડદો, ત્રાંસી આંખ, LASIK અને કૃત્રિમ આંખની સારવાર. ફોન કે વોટ્સએપ +91 78743 84848."),
+             desc=("Divyesh Eye Hospital, New Adajan, Surat. Cataract, glaucoma, retina, squint, SMILE pro, LASIK, ICL and artificial eye care by Dr Divyesh Shah, MS (Ophthalmology), operating since 1997. Call or WhatsApp +91 78743 84848.",
+                   "દિવ્યેશ આઈ હોસ્પિટલ, ન્યુ અડાજણ, સુરત. 1997થી ઓપરેશન કરતા ડૉ. દિવ્યેશ શાહ, MS (આંખ) દ્વારા મોતિયો, ઝામર, પડદો, ત્રાંસી આંખ, LASIK અને કૃત્રિમ આંખની સારવાર. ફોન કે વોટ્સએપ +91 78743 84848."),
              body=page_home, schema=[clinic_schema(), doctor_schema()]),
         dict(slug="about", title=("Dr Divyesh Shah, eye surgeon", "ડૉ. દિવ્યેશ શાહ, આંખના સર્જન"),
-             desc=("Dr Divyesh Shah, MBBS, MS (Ophthalmology), B.J. Medical College. At Divyesh Eye Hospital, New Adajan, Surat since 2006, with more than 1 lakh eye surgeries.",
-                   "ડૉ. દિવ્યેશ શાહ, MBBS, MS (આંખ), બી.જે. મેડિકલ કોલેજ. 2006થી દિવ્યેશ આઈ હોસ્પિટલ, ન્યુ અડાજણ, સુરતમાં, 1 લાખથી વધુ ઓપરેશન."),
+             desc=("Dr Divyesh Shah, MBBS, MS (Ophthalmology), B.J. Medical College. Operating since 1997, at Divyesh Eye Hospital, New Adajan, Surat since 2006, with more than 1 lakh eye surgeries.",
+                   "ડૉ. દિવ્યેશ શાહ, MBBS, MS (આંખ), બી.જે. મેડિકલ કોલેજ. 1997થી ઓપરેશન, 2006થી દિવ્યેશ આઈ હોસ્પિટલ, ન્યુ અડાજણ, સુરતમાં, 1 લાખથી વધુ ઓપરેશન."),
              body=page_about, schema=[doctor_schema(), clinic_schema()], og="drdivyesh"),
         dict(slug="services", title=("Eye treatments", "આંખની સારવાર"),
              desc=("All eye treatments at Divyesh Eye Hospital, Surat: cataract, glaucoma, retina, SMILE pro, LASIK and ICL, squint, cornea and keratoconus, eyelid and tear duct surgery, artificial eye.",

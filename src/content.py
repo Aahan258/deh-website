@@ -210,8 +210,8 @@ SERVICES["squint"] = dict(
     h1=("A squint does not go away on its own.", "ત્રાંસી આંખ જાતે સીધી થતી નથી."),
     lead=("A squint is when the two eyes do not point the same way. In children, early treatment protects vision in the weaker eye. Adults can be treated too, for appearance and sometimes to stop double vision.",
           "ત્રાંસી આંખ એટલે બંને આંખો એક દિશામાં ન જોવી. બાળકોમાં વહેલી સારવારથી નબળી આંખની નજર બચે છે. પુખ્ત વયના લોકોની પણ સારવાર થાય છે, દેખાવ માટે અને ક્યારેક ડબલ દેખાતું બંધ કરવા."),
-    img="squinthijab", img_alt=("A patient before (left) and after (right) squint surgery, shared with consent", "ત્રાંસી આંખના ઓપરેશન પહેલાં (ડાબે) અને પછી (જમણે) દર્દી, સંમતિથી"),
-    thumb="squinthijab",
+    img="squint4", img_alt=("A patient before (left) and after (right) squint surgery, shared with consent", "ત્રાંસી આંખના ઓપરેશન પહેલાં (ડાબે) અને પછી (જમણે) દર્દી, સંમતિથી"),
+    thumb="squint4",
     short=("Squint surgery, lazy eye care and children's eye checks.", "ત્રાંસી આંખનું ઓપરેશન, આળસુ આંખની સારવાર અને બાળકોની આંખની તપાસ."),
     signs_title=("Watch for these in your child", "બાળકમાં આ ધ્યાન રાખો"),
     signs=[
@@ -228,7 +228,7 @@ SERVICES["squint"] = dict(
         (("Squint surgery", "ત્રાંસી આંખનું ઓપરેશન"), ("Adjusts the eye muscles to straighten the eye. Children are operated under general anaesthesia with monitoring. Most go home the same day.", "આંખના સ્નાયુઓ ગોઠવીને આંખ સીધી કરાય છે. બાળકોનું ઓપરેશન બેભાન કરીને, સતત મોનિટરિંગ સાથે થાય છે. મોટા ભાગના એ જ દિવસે ઘરે જાય છે.")),
     ],
     extra=[],
-    beforeafter=["squinthijab", "squintgirl", "squint1", "squint2", "squint4", "squint5"],
+    beforeafter=["squint4", "squintgirl", "squint5", "squinthijab", "squint1", "squint2"],
     ba_title=("Before and after squint treatment.", "ત્રાંસી આંખની સારવાર પહેલાં અને પછી."),
     faqs=[
         (("When should my child have a first eye check?", "બાળકની પહેલી આંખની તપાસ ક્યારે કરાવવી?"),
